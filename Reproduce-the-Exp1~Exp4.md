@@ -1,3 +1,5 @@
+Before reproducing, Please check [Document for Arguments](https://github.com/7dudtj/HiRM/wiki/Document-for-Arguments) at Wiki.
+
 # Exp1
 ## Using Arguments
 - --dataset
