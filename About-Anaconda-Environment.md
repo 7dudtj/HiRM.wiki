@@ -4,8 +4,8 @@ We recommend to use anaconda, since we did our work using anaconda
 ## 1. Create Anaconda Environment
 Since we used python 3.10.11, so create anaconda environment with python 3.10.11
 ```bash
-conda create -n sojong python=3.10.11
-conda activate sojong
+conda create -n HiRM python=3.10.11
+conda activate HiRM
 ```
 ## 2. Install Packages
 Sadly, if you try to install "sparsesvd" package with using pip, error occurs.
