@@ -12,7 +12,8 @@ Sadly, if you try to install "sparsesvd" package with using pip, error occurs.
 This might be the solution, but THIS IS NOT 100% SOLUTION FOR THIS ERROR. Please remind this.
 ### 1) Instal Essential Packages
 ```bash
-pip install torch==2.0.0 pandas==2.0.1 scipy==1.10.1 numpy==1.24.3 tensorboardX==2.6 scikit-learn==1.2.2 tqdm==4.65.0 fbpca==1.0 Cython==0.29.34
+pip install torch==2.0.0 pandas==2.0.1 scipy==1.10.1 numpy==1.24.3 tensorboardX==2.6 \ 
+scikit-learn==1.2.2 tqdm==4.65.0 fbpca==1.0 Cython==0.29.34
 ```
 ### 2) Install sparsesvd package from source file
 This code is from [sparsesvd installation guide from pypi](https://pypi.org/project/sparsesvd/)
